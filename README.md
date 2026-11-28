@@ -28,7 +28,7 @@ On Ubuntu or WSL Ubuntu, install `sudo apt-get install -y iverilog make` (after 
 
 ## Verification
 
-The self-checking testbench (`tb/tb_alu4.v`) applies all 1,024 combinations of 16 values for `a`, 16 for `b`, and 4 opcodes; it compares result, zero, carry, and overflow on every case. Any mismatch causes a non-zero simulator exit.
+The self-checking testbench ([`tb_alu4.v`](tb_alu4.v)) applies all 1,024 combinations of 16 values for `a`, 16 for `b`, and 4 opcodes; it compares result, zero, carry, and overflow on every case. Any mismatch causes a non-zero simulator exit.
 
 From this standalone project folder:
 
